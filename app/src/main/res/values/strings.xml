@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">DuzPaint</string>
+    <string name="studio_tagline">Estudio de dibujo e ilustración digital</string>
+    <string name="new_artwork">Nuevo lienzo</string>
+    <string name="import_photo">Importar foto</string>
+    <string name="my_gallery">Mi Galería</string>
+    <string name="no_artworks_title">Sin obras guardadas</string>
+    <string name="no_artworks_subtitle">Importa una foto arriba o toca + abajo para crear un nuevo lienzo.</string>
+    <string name="export_success">Obra guardada en tu galería de fotos</string>
+    <string name="export_error">No se pudo exportar la imagen</string>
+</resources>

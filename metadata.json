@@ -1,0 +1,6 @@
+{
+  "name": "DuzPaint",
+  "description": "Estudio completo de dibujo digital DuzPaint con pinceles profesionales, capas con carpetas, reglas, volteo, filtros FX y timelapse.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
